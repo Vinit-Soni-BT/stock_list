@@ -1,0 +1,18 @@
+[
+  {"company": "Apple Inc.", "ticker": "AAPL", "price": 228.52, "change": 1.84, "changePercent": 0.81},
+  {"company": "Microsoft Corporation", "ticker": "MSFT", "price": 449.12, "change": -2.37, "changePercent": -0.53},
+  {"company": "Alphabet Inc.", "ticker": "GOOGL", "price": 172.45, "change": 0.92, "changePercent": 0.54},
+  {"company": "Amazon.com, Inc.", "ticker": "AMZN", "price": 182.36, "change": -1.25, "changePercent": -0.68},
+  {"company": "NVIDIA Corporation", "ticker": "NVDA", "price": 118.23, "change": 3.74, "changePercent": 3.27},
+  {"company": "Meta Platforms, Inc.", "ticker": "META", "price": 504.11, "change": -4.16, "changePercent": -0.82},
+  {"company": "Tesla, Inc.", "ticker": "TSLA", "price": 239.68, "change": 7.95, "changePercent": 3.43},
+  {"company": "Berkshire Hathaway Inc.", "ticker": "BRK.B", "price": 435.72, "change": 0.57, "changePercent": 0.13},
+  {"company": "JPMorgan Chase & Co.", "ticker": "JPM", "price": 206.31, "change": -0.44, "changePercent": -0.21},
+  {"company": "Johnson & Johnson", "ticker": "JNJ", "price": 159.77, "change": 0.18, "changePercent": 0.11},
+  {"company": "Visa Inc.", "ticker": "V", "price": 282.65, "change": -1.92, "changePercent": -0.67},
+  {"company": "The Coca-Cola Company", "ticker": "KO", "price": 64.71, "change": 0.05, "changePercent": 0.08},
+  {"company": "Intel Corporation", "ticker": "INTC", "price": 36.94, "change": -0.39, "changePercent": -1.04},
+  {"company": "Advanced Micro Devices, Inc.", "ticker": "AMD", "price": 147.21, "change": 2.11, "changePercent": 1.45}
+]
+
+

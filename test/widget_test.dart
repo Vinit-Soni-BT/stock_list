@@ -7,24 +7,29 @@
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-
 import 'package:stock_list_demo/main.dart';
 
 void main() {
-  testWidgets('Counter increments smoke test', (WidgetTester tester) async {
-    // Build our app and trigger a frame.
+  testWidgets('Renders stock list screen with search', (WidgetTester tester) async {
     await tester.pumpWidget(const MyApp());
 
-    // Verify that our counter starts at 0.
-    expect(find.text('0'), findsOneWidget);
-    expect(find.text('1'), findsNothing);
+    // AppBar title
+    expect(find.text('Stocks'), findsOneWidget);
 
-    // Tap the '+' icon and trigger a frame.
-    await tester.tap(find.byIcon(Icons.add));
-    await tester.pump();
+    // Search field
+    expect(find.byType(TextField), findsOneWidget);
 
-    // Verify that our counter has incremented.
-    expect(find.text('0'), findsNothing);
-    expect(find.text('1'), findsOneWidget);
+    // Wait for data load
+    await tester.pumpAndSettle();
+
+    // Ensure list populated (at least one ListTile)
+    expect(find.byType(ListTile), findsWidgets);
+
+    // Search for a known ticker
+    await tester.enterText(find.byType(TextField), 'AAPL');
+    await tester.pumpAndSettle();
+
+    // At least one matching item remains
+    expect(find.byType(ListTile), findsWidgets);
   });
 }
